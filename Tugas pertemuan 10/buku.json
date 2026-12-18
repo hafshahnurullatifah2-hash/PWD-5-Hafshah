@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "judul": "Basis Data Relasional",
+        "penulis": "Abdul Kadir",
+        "edisi": "Edisi 2",
+        "stok": 6
+    },
+    {
+        "id": 2,
+        "judul": "Pemrograman Web PHP",
+        "penulis": "Budi Raharjo",
+        "edisi": "Edisi Revisi",
+        "stok": 4
+    }
+]
